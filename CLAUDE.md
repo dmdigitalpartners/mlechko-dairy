@@ -64,4 +64,6 @@
 - Always add `.env` and `.claude` to `.gitignore`
 
 ## Current State
-[Update this section as the project evolves]
+Live at https://www.mlechko-magazin.com (static HTML, Vercel; a merge to `main` deploys).
+
+**SEO:** read `docs/seo/README.md` before changing pages, metadata, structured data, sitemap or robots. Run `npm run seo:check` before finishing. Ask before any visual change. The repo is public, so analytics and sensitive notes go only in `docs/seo/private/`.
