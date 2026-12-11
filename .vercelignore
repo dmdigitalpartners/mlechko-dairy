@@ -30,3 +30,8 @@ images/hero-header.jpg
 images/Mlechko-Logo.png
 images/Viber Icon.png
 measure-bytes.sh
+
+# SEO documentation and tooling: repo only, never served.
+docs/
+scripts/
+README.md

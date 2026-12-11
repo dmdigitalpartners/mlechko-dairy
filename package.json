@@ -4,7 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node serve.mjs",
+    "seo:check": "node scripts/seo/check.mjs",
+    "seo:check:live": "node scripts/seo/check.mjs --live",
+    "seo:check:browser": "node seo-check.mjs http://localhost:3217",
+    "test": "node scripts/seo/check.mjs"
   },
   "keywords": [],
   "author": "",
